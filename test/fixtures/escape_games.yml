@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  title: MyString
+  desc: MyText
+  question1: MyText
+  ans1: MyText
+  question2: MyText
+  ans2: MyText
+  question3: MyText
+  ans3: MyText
+
+two:
+  title: MyString
+  desc: MyText
+  question1: MyText
+  ans1: MyText
+  question2: MyText
+  ans2: MyText
+  question3: MyText
+  ans3: MyText

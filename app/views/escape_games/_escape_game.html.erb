@@ -1,0 +1,46 @@
+<div id="<%= dom_id escape_game %>">
+  <p>
+    <strong>Title:</strong>
+    <%= escape_game.title %>
+  </p>
+
+  <p>
+    <strong>Desc:</strong>
+    <%= escape_game.desc %>
+  </p>
+
+  <p>
+    <strong>Question1:</strong>
+    <%= escape_game.question1 %>
+  </p>
+
+  <p>
+    <strong>Question2:</strong>
+    <%= escape_game.question2 %>
+  </p>
+
+  <p>
+    <strong>Question3:</strong>
+    <%= escape_game.question3 %>
+  </p>
+
+  <p>
+    <%= form_for [@escape_game, @escape_game.user_answers.build] do |f| %>
+      <div class='field'>
+        <%= f.label "Your answer for Q1:" %><br>
+        <%= f.text_field :user_ans1 %>
+      </div>
+      <div class='field'>
+        <%= f.label "Your answer for Q2:" %><br>
+        <%= f.text_field :user_ans2 %>
+      </div>
+      <div class='field'>
+        <%= f.label "Your answer for Q3:" %><br>
+        <%= f.text_field :user_ans3 %>
+      </div>
+      <div class='actions'>
+        <%= f.submit "Check your answers" %>
+      </div>
+    <% end %>
+  </p>
+</div>

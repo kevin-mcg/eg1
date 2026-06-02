@@ -1,0 +1,15 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Escape games" %>
+
+<h1>Escape games</h1>
+
+<div id="escape_games">
+  <% @escape_games.each do |escape_game| %>
+    <p>
+      <%= link_to escape_game.title, escape_game %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New escape game", new_escape_game_path %>

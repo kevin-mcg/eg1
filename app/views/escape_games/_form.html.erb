@@ -1,0 +1,57 @@
+<%= form_with(model: escape_game) do |form| %>
+  <% if escape_game.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(escape_game.errors.count, "error") %> prohibited this escape_game from being saved:</h2>
+
+      <ul>
+        <% escape_game.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :title, style: "display: block" %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.label :desc, style: "display: block" %>
+    <%= form.text_area :desc %>
+  </div>
+
+  <div>
+    <%= form.label :question1, style: "display: block" %>
+    <%= form.text_area :question1 %>
+  </div>
+
+  <div>
+    <%= form.label :ans1, style: "display: block" %>
+    <%= form.text_area :ans1 %>
+  </div>
+
+  <div>
+    <%= form.label :question2, style: "display: block" %>
+    <%= form.text_area :question2 %>
+  </div>
+
+  <div>
+    <%= form.label :ans2, style: "display: block" %>
+    <%= form.text_area :ans2 %>
+  </div>
+
+  <div>
+    <%= form.label :question3, style: "display: block" %>
+    <%= form.text_area :question3 %>
+  </div>
+
+  <div>
+    <%= form.label :ans3, style: "display: block" %>
+    <%= form.text_area :ans3 %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

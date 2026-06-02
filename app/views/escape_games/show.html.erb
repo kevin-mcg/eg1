@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @escape_game %>
+
+<div>
+  <%= link_to "Edit this escape game", edit_escape_game_path(@escape_game) %> |
+  <%= link_to "Back to escape games", escape_games_path %>
+
+  <%= button_to "Destroy this escape game", @escape_game, method: :delete %>
+</div>

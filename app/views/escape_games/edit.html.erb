@@ -1,0 +1,12 @@
+<% content_for :title, "Editing escape game" %>
+
+<h1>Editing escape game</h1>
+
+<%= render "form", escape_game: @escape_game %>
+
+<br>
+
+<div>
+  <%= link_to "Show this escape game", @escape_game %> |
+  <%= link_to "Back to escape games", escape_games_path %>
+</div>
