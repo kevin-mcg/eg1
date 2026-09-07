@@ -18,6 +18,10 @@
   </head>
 
   <body>
+    <% flash.each do |type, message| %>
+      <p style="color: <%= type.to_sym == :alert ? 'red' : 'green' %>"><%= message %></p>
+    <% end %>
+
     <%= yield %>
   </body>
 </html>
